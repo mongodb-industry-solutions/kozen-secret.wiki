@@ -1,4 +1,4 @@
-# 🏠 Kozen-Secret Home
+# 🏠 Kozen Secret Manager Module
 
 Kozen-Secret extends the Kozen automation ecosystem with a unified way to manage API keys, credentials, and certificates across multiple secret backends. By inheriting Kozen’s dependency injection, structured logging, and multi-interface runtime, teams can expose the same secret-management capabilities through CLI actions or Model Context Protocol (MCP) tools with minimal additional wiring [Kozen Wiki](https://github.com/mongodb-industry-solutions/kozen-engine/wiki).
 
