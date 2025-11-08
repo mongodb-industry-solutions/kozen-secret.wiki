@@ -7,7 +7,7 @@ Follow these steps to install, configure, and run Kozen-Secret locally or in you
 Add Kozen-Secret to your project alongside the Kozen core runtime.
 
 ```shell
-npm install @mongodb-solution-assurance/kozen-secret
+npm install @mongodb-solution-assurance/kozen @mongodb-solution-assurance/kozen-secret
 ```
 
 Verify that Kozen CLI lists the secret module commands.
@@ -17,38 +17,19 @@ npx kozen --action=help
 npx kozen --action=secret:help
 ```
 
-## 🧩 2. Wire the controller
+## ⚙️ 2. Enable the module
 
-Declare the secret controller in your Kozen configuration (JSON or TypeScript). The default `ioc.json` shipped with the module binds the `secret:manager` service and its AWS/MongoDB delegates. You can reuse it or create your own minimal file, for example:
+Tell Kozen to load the secret plugin either by exporting an environment variable or by passing a CLI flag when you run Kozen.
 
-```json
-{
-  "secret:manager": {
-    "target": "SecretManager",
-    "type": "class",
-    "lifetime": "singleton",
-    "path": "services",
-    "args": [
-      {
-        "type": "mdb",
-        "cloud": {
-          "region": "us-east-1",
-          "accessKeyId": "AWS_ACCESS_KEY_ID",
-          "secretAccessKey": "AWS_SECRET_ACCESS_KEY"
-        },
-        "mdb": {
-          "enabled": true,
-          "database": "kozen",
-          "collection": "secrets",
-          "uri": "MDB_URI"
-        }
-      }
-    ]
-  }
-}
+```shell
+# Environment variable
+export KOZEN_MODULE_LOAD=@mongodb-solution-assurance/kozen-secret
+
+# CLI flag
+npx kozen --moduleLoad=@mongodb-solution-assurance/kozen-secret --action=secret:metadata
 ```
 
-Point Kozen to this file when you run it (for example with `--config=./secret.ioc.json`).
+When the module loads correctly, `kozen --action=secret:help` lists the available commands for `set`, `get`, and `metadata`.
 
 ## 📝 3. Set environment defaults
 
