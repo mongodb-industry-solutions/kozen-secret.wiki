@@ -48,7 +48,7 @@ KOZEN_SM_ALT=kozen-secrets.alt
 
 AWS_ACCESS_KEY_ID=...               # used by AWS Secrets Manager
 AWS_SECRET_ACCESS_KEY=...
-MDB_URI=mongodb+srv://user:pass@cluster.mongodb.net/?retryWrites=true&w=majority
+MDB_URI=mongodb+srv://<user>:<pass>@<cluster>/?retryWrites=true&w=majority
 MDB_MASTER_KEY=BASE64_MASTER_KEY    # optional local KMS key override
 ```
 
