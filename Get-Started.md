@@ -7,7 +7,7 @@ Follow these steps to install, configure, and run Kozen-Secret locally or in you
 Add Kozen-Secret to your project alongside the Kozen core runtime.
 
 ```shell
-npm install @mongodb-solution-assurance/kozen @mongodb-solution-assurance/kozen-secret
+npm install @kozen/engine @kozen/secret
 ```
 
 Verify that Kozen CLI lists the secret module commands.
@@ -23,10 +23,10 @@ Tell Kozen to load the secret plugin either by exporting an environment variable
 
 ```shell
 # Environment variable
-export KOZEN_MODULE_LOAD=@mongodb-solution-assurance/kozen-secret
+export KOZEN_MODULE_LOAD=@kozen/secret
 
 # CLI flag
-npx kozen --moduleLoad=@mongodb-solution-assurance/kozen-secret --action=secret:metadata
+npx kozen --moduleLoad=@kozen/secret --action=secret:metadata
 ```
 
 When the module loads correctly, `kozen --action=secret:help` lists the available commands for `set`, `get`, and `metadata`.
@@ -36,7 +36,7 @@ When the module loads correctly, `kozen --action=secret:help` lists the availabl
 Create an `.env` file (or export variables directly) to preload your preferred command options.
 
 ```env
-KOZEN_MODULE_LOAD=@mongodb-solution-assurance/kozen-secret
+KOZEN_MODULE_LOAD=@kozen/secret
 KOZEN_ACTION=secret:get
 KOZEN_STACK=dev
 KOZEN_PROJECT=sample-app
@@ -48,7 +48,7 @@ KOZEN_SM_ALT=kozen-secrets.alt
 
 AWS_ACCESS_KEY_ID=...               # used by AWS Secrets Manager
 AWS_SECRET_ACCESS_KEY=...
-MDB_URI=mongodb+srv://user:pass@cluster.mongodb.net/?retryWrites=true&w=majority
+MDB_URI=mongodb+srv://<user>:<pass>@<cluster>/?retryWrites=true&w=majority
 MDB_MASTER_KEY=BASE64_MASTER_KEY    # optional local KMS key override
 ```
 
@@ -84,4 +84,4 @@ The MCP `kozen_secret_save` tool mirrors the CLI `set` command, enabling assista
 
 ---
 
-← Previous: [Introduction](https://github.com/mongodb-industry-solutions/kozen-secret/wiki/Introduction) | Next: [Configuration](https://github.com/mongodb-industry-solutions/kozen-secret/wiki/Configuration)
+← Previous: [Introduction](https://github.com/mongodb-industry-solutions/kozen-secret/wiki/Introduction) | Next: [Configuration](https://github.com/mongodb-industry-solutions/kozen-secret/wiki/Configuration) →

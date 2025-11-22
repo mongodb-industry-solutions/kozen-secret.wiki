@@ -26,4 +26,4 @@ Kozen-Secret is designed to grow. The most requested secret managers that are no
 
 ---
 
-← Previous: [Home](https://github.com/mongodb-industry-solutions/kozen-secret/wiki/Home) | Next: [Get-Started](https://github.com/mongodb-industry-solutions/kozen-secret/wiki/Get-Started)
+← Previous: [Home](https://github.com/mongodb-industry-solutions/kozen-secret/wiki/Home) | Next: [Get-Started](https://github.com/mongodb-industry-solutions/kozen-secret/wiki/Get-Started) →

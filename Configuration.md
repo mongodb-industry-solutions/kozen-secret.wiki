@@ -10,7 +10,7 @@ This page explains how to tailor Kozen-Secret for your environments, covering CL
 - `--driver=<aws|mdb>`: Chooses the backend delegate at runtime. Defaults to the type defined in the IoC configuration.
 - `--stack=<id>` and `--project=<id>`: Optional tags used in logging and multi-tenant secret partitioning.
 - `--config=<file>`: Points to the Kozen configuration (IoC) that wires the secret module.
-- `--moduleLoad=@mongodb-solution-assurance/kozen-secret`: Loads Kozen-Secret on demand when the module is not already registered via environment variables.
+- `--moduleLoad=@kozen/secret`: Loads Kozen-Secret on demand when the module is not already registered via environment variables.
 
 ## 🌐 Environment fallbacks
 Kozen-Secret automatically reads environment variables when CLI flags are omitted. The most relevant keys are:
@@ -78,4 +78,4 @@ Point Kozen to your IoC file when executing (`--config=./secret.ioc.json`) or re
 
 ---
 
-← Previous: [Get-Started](https://github.com/mongodb-industry-solutions/kozen-secret/wiki/Get-Started) | Next: [Home](https://github.com/mongodb-industry-solutions/kozen-secret/wiki/Home)
+← Previous: [Get-Started](https://github.com/mongodb-industry-solutions/kozen-secret/wiki/Get-Started) | Next: [Home](https://github.com/mongodb-industry-solutions/kozen-secret/wiki/Home) →
